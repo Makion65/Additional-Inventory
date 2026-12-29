@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "additional_inventory",
+  "version": "${version}",
+  "name": "Additional Inventory",
+  "description": "Adds two extra inventory rows (18 slots) rendered below the hotbar in the survival inventory screen and in chest/generic container screens.",
+  "authors": [
+    "MakionGames"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.vibecodes.additionalinventory.AdditionalInventory"
+    ]
+  },
+  "mixins": [
+    "additional_inventory.mixins.json",
+    "additional_inventory.client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

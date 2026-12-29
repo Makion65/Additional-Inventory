@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "refmap": "additional_inventory-refmap.json",
+  "package": "net.vibecodes.additionalinventory.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "GenericContainerScreenHandlerMixin",
+    "InventoryMixin",
+    "PlayerInventoryMixin",
+    "PlayerScreenHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
